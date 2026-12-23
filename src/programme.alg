@@ -1,49 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description texte="" courant="nbV PREND_LA_VALEUR nombredeV(V,Tab,n)"/>
+    <description courant="FIN_ALGORITHME" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctetat="inactif" fctcode=""/>
-    <F2 F2para="" F2etat="inactif" F2lignes="" F2defaut=""/>
+    <F2 F2para="" F2defaut="" F2lignes="" F2etat="inactif"/>
     <repere repetat="inactif" repcode="-10#10#-10#10#2#2"/>
-    <param maxBoucle="500000" epaisseurPoint="2" arrondiAuto="vrai" epaisseurLigne="2" totalAffichages="1000" totalBoucles="5000000" nbDecimales="8"/>
-    <item algoitem="FONCTIONS_UTILISEES" code="200#declarationfonctions">
-        <item algoitem="FONCTION nombredeV (V,Tab,n)" code="201#nombredeV #V,Tab,n">
-            <item algoitem="VARIABLES_FONCTION" code="202#declarationsvariablesfonction"/>
-            <item algoitem="DEBUT_FONCTION" code="203#debutfonction"/>
-            <item algoitem="AFFICHER &quot;Entrer les valeurs du tableau&quot;" code="4#Entrer les valeurs du tableau#0"/>
-            <item algoitem="POUR i ALLANT_DE 1 A n" code="12#i#1#n">
-                <item algoitem="DEBUT_POUR" code="13#debutpour"/>
-                <item algoitem="LIRE Tab[i]" code="2#Tab#i"/>
-                <item algoitem="FIN_POUR" code="14#finpour"/>
+    <param totalAffichages="1000" totalBoucles="5000000" maxBoucle="500000" arrondiAuto="vrai" nbDecimales="8" epaisseurLigne="2" epaisseurPoint="2"/>
+    <item code="200#declarationfonctions" algoitem="FONCTIONS_UTILISEES">
+        <item code="201#nombredeV #V,Tab,n" algoitem="FONCTION nombredeV (V,Tab,n)">
+            <item code="202#declarationsvariablesfonction" algoitem="VARIABLES_FONCTION"/>
+            <item code="203#debutfonction" algoitem="DEBUT_FONCTION"/>
+            <item code="4#Entrer les valeurs du tableau#0" algoitem="AFFICHER &quot;Entrer les valeurs du tableau&quot;"/>
+            <item code="12#i#1#n" algoitem="POUR i ALLANT_DE 1 A n">
+                <item code="13#debutpour" algoitem="DEBUT_POUR"/>
+                <item code="2#Tab#i" algoitem="LIRE Tab[i]"/>
+                <item code="14#finpour" algoitem="FIN_POUR"/>
             </item>
-            <item algoitem="AFFICHER &quot;choisir un nombre à rechercher dans le tableau&quot;" code="4#choisir un nombre à rechercher dans le tableau#0"/>
-            <item algoitem="LIRE V" code="2#V#pasliste"/>
-            <item algoitem="POUR i ALLANT_DE 1 A n" code="12#i#1#n">
-                <item algoitem="DEBUT_POUR" code="13#debutpour"/>
-                <item algoitem="SI (V==Tab[i]) ALORS" code="6#V==Tab[i]">
-                    <item algoitem="DEBUT_SI" code="7#debutsi"/>
-                    <item algoitem="x PREND_LA_VALEUR x+1" code="5#x#x+1#pasliste"/>
-                    <item algoitem="FIN_SI" code="8#finsi"/>
+            <item code="4#choisir un nombre à rechercher dans le tableau#0" algoitem="AFFICHER &quot;choisir un nombre à rechercher dans le tableau&quot;"/>
+            <item code="2#V#pasliste" algoitem="LIRE V"/>
+            <item code="12#i#1#n" algoitem="POUR i ALLANT_DE 1 A n">
+                <item code="13#debutpour" algoitem="DEBUT_POUR"/>
+                <item code="6#V==Tab[i]" algoitem="SI (V==Tab[i]) ALORS">
+                    <item code="7#debutsi" algoitem="DEBUT_SI"/>
+                    <item code="5#x#x+1#pasliste" algoitem="x PREND_LA_VALEUR x+1"/>
+                    <item code="8#finsi" algoitem="FIN_SI"/>
                 </item>
-                <item algoitem="FIN_POUR" code="14#finpour"/>
+                <item code="14#finpour" algoitem="FIN_POUR"/>
             </item>
-            <item algoitem="RENVOYER x" code="205#x"/>
-            <item algoitem="FIN_FONCTION" code="204#finfonction"/>
+            <item code="205#x" algoitem="RENVOYER x"/>
+            <item code="204#finfonction" algoitem="FIN_FONCTION"/>
         </item>
     </item>
-    <item algoitem="VARIABLES" code="100#declarationsvariables">
-        <item algoitem="Tab EST_DU_TYPE LISTE" code="1#LISTE#Tab"/>
-        <item algoitem="V EST_DU_TYPE NOMBRE" code="1#NOMBRE#V"/>
-        <item algoitem="n EST_DU_TYPE NOMBRE" code="1#NOMBRE#n"/>
-        <item algoitem="i EST_DU_TYPE NOMBRE" code="1#NOMBRE#i"/>
-        <item algoitem="x EST_DU_TYPE NOMBRE" code="1#NOMBRE#x"/>
-        <item algoitem="nbV EST_DU_TYPE NOMBRE" code="1#NOMBRE#nbV"/>
+    <item code="100#declarationsvariables" algoitem="VARIABLES">
+        <item code="1#LISTE#Tab" algoitem="Tab EST_DU_TYPE LISTE"/>
+        <item code="1#NOMBRE#V" algoitem="V EST_DU_TYPE NOMBRE"/>
+        <item code="1#NOMBRE#n" algoitem="n EST_DU_TYPE NOMBRE"/>
+        <item code="1#NOMBRE#i" algoitem="i EST_DU_TYPE NOMBRE"/>
+        <item code="1#NOMBRE#x" algoitem="x EST_DU_TYPE NOMBRE"/>
+        <item code="1#NOMBRE#nbV" algoitem="nbV EST_DU_TYPE NOMBRE"/>
     </item>
-    <item algoitem="DEBUT_ALGORITHME" code="101#debutalgo">
-        <item algoitem="AFFICHER &quot;Nombre d'éléments du tableau&quot;" code="4#Nombre d'éléments du tableau#1"/>
-        <item algoitem="LIRE n" code="2#n#pasliste"/>
-        <item algoitem="x PREND_LA_VALEUR 0" code="5#x#0#pasliste"/>
-        <item algoitem="nbV PREND_LA_VALEUR nombredeV(V,Tab,n)" code="5#nbV#nombredeV(V,Tab,n)#pasliste"/>
+    <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
+        <item code="4#Nombre d'éléments du tableau#1" algoitem="AFFICHER &quot;Nombre d'éléments du tableau&quot;"/>
+        <item code="2#n#pasliste" algoitem="LIRE n"/>
+        <item code="5#x#0#pasliste" algoitem="x PREND_LA_VALEUR 0"/>
+        <item code="5#nbV#nombredeV(V,Tab,n)#pasliste" algoitem="nbV PREND_LA_VALEUR nombredeV(V,Tab,n)"/>
+        <item code="4#Il y a #0" algoitem="AFFICHER &quot;Il y a &quot;"/>
+        <item code="3#nbV#0#pasliste" algoitem="AFFICHER nbV"/>
+        <item code="4# fois le nombre V dans le tableau#0" algoitem="AFFICHER &quot; fois le nombre V dans le tableau&quot;"/>
     </item>
-    <item algoitem="FIN_ALGORITHME" code="102#finalgo"/>
+    <item code="102#finalgo" algoitem="FIN_ALGORITHME"/>
 </Algo>
