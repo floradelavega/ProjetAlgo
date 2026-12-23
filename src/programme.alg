@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="FIN_ALGORITHME" texte=""/>
+    <description texte="" courant="AFFICHER &quot;A bientot !&quot;"/>
     <extension extnom="inactif"/>
     <fonction fctetat="inactif" fctcode=""/>
-    <F2 F2para="" F2defaut="" F2lignes="" F2etat="inactif"/>
+    <F2 F2para="" F2etat="inactif" F2lignes="" F2defaut=""/>
     <repere repetat="inactif" repcode="-10#10#-10#10#2#2"/>
-    <param totalAffichages="1000" totalBoucles="5000000" maxBoucle="500000" arrondiAuto="vrai" nbDecimales="8" epaisseurLigne="2" epaisseurPoint="2"/>
+    <param totalBoucles="5000000" epaisseurLigne="2" arrondiAuto="vrai" nbDecimales="8" maxBoucle="500000" epaisseurPoint="2" totalAffichages="1000"/>
     <item code="200#declarationfonctions" algoitem="FONCTIONS_UTILISEES">
         <item code="201#nombredeV #V,Tab,n" algoitem="FONCTION nombredeV (V,Tab,n)">
             <item code="202#declarationsvariablesfonction" algoitem="VARIABLES_FONCTION"/>
@@ -47,6 +47,7 @@
         <item code="4#Il y a #0" algoitem="AFFICHER &quot;Il y a &quot;"/>
         <item code="3#nbV#0#pasliste" algoitem="AFFICHER nbV"/>
         <item code="4# fois le nombre V dans le tableau#0" algoitem="AFFICHER &quot; fois le nombre V dans le tableau&quot;"/>
+        <item code="4#A bientot !#0" algoitem="AFFICHER &quot;A bientot !&quot;"/>
     </item>
     <item code="102#finalgo" algoitem="FIN_ALGORITHME"/>
 </Algo>
